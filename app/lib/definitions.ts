@@ -2,6 +2,14 @@
 // It describes the shape of the data, and what data type each property should accept.
 // For simplicity of teaching, we're manually defining these types.
 // However, these types are generated automatically if you're using an ORM such as Prisma.
+
+// en francais
+// Ce fichier contient des définitions de types pour vos données.
+// Il décrit la forme des données, et quel type de données chaque propriété doit accepter.
+// Pour simplifier l'enseignement
+// nous définissons manuellement ces types.
+// Cependant, ces types sont générés automatiquement si vous utilisez un ORM tel que Prisma.
+
 export type User = {
   id: string;
   name: string;
@@ -40,6 +48,7 @@ export type LatestInvoice = {
 };
 
 // The database returns a number for amount, but we later format it to a string with the formatCurrency function
+// Cette base de données retourne un nombre pour le montant, mais nous le formatons ensuite en une chaîne avec la fonction formatCurrency
 export type LatestInvoiceRaw = Omit<LatestInvoice, 'amount'> & {
   amount: number;
 };
